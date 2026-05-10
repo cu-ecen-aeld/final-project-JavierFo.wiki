@@ -13,7 +13,7 @@ The goal of this project is to build a robust, real-time embedded system capable
 Demonstrating the full lifecycle of an embedded Linux product—from training a Quantization-Aware (QAT) model and building a custom Yocto distribution to implementing a high-concurrency C++ application that bridges hardware-accelerated video pipelines with cloud telemetry.
 
 ## 1. Hardware Block Diagram
-<img width="576" height="512" alt="ChatGPT Image 8 may 2026, 06_27_16 p m" src="https://github.com/user-attachments/assets/5c326d4f-e43b-46f5-b9ba-28871d991a00" />
+<img width="600" height="512" alt="ChatGPT Image 8 may 2026, 06_27_16 p m" src="https://github.com/user-attachments/assets/5c326d4f-e43b-46f5-b9ba-28871d991a00" />
 
 ## 2. Target Build System
 This project utilizes the Yocto Project (Poky distribution) to generate a minimal, production-ready Linux image. 
