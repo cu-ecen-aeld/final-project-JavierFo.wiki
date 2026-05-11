@@ -116,3 +116,6 @@ cmake ..
 make -j$(nproc)
 ./pet-classifier-host
 ```
+
+## 12. Student Video Demos: 
+[Final Project Video](https://github.com/cu-ecen-aeld/final-project-JavierFo/wiki/JavierFo-Final-Project-Video)
