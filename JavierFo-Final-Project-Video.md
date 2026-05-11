@@ -3,7 +3,8 @@
 Engineered an Edge-AI vision system on Raspberry Pi 4 using a custom Yocto Linux distribution, featuring an INT8-quantized MobileNetV2 model optimized via Quantization-Aware Training (QAT) for TensorFlow Lite inference, integrated with V4L2 video pipelines and MQTT for real-time cloud telemetry.
 
 # 2. Video Outline: 
-
+[Final Project Video - YouTube](https://youtu.be/UMRM5D8mKnc)
+* In this video a demonstration of the Edge-AI vision system on Raspberry Pi 4 is presented. The custom yocto linux session is initialized on a MacBook terminal and the mqtt client web link is: https://www.hivemq.com/demos/websocket-client/ . 5 different classes of dogs and cat are shown to be inferred by the quantized MobileNetV2 CNN model.
 
 # 3. Challenges: 
 
